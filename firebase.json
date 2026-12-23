@@ -3,7 +3,10 @@
     "public": "dist/reeltosave/browser",
     "ignore": [
       "firebase.json",
-      "**/.*",
+      ".firebaserc",
+      ".firebase/**",
+      ".git/**",
+      ".github/**",
       "**/node_modules/**"
     ],
     "rewrites": [
