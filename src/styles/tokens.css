@@ -1,0 +1,24 @@
+:root,
+html.dark {
+  color-scheme: dark;
+  --bg-canvas: #0B0D10;
+  --bg-surface: #12161D;
+  --bg-surface-hover: #171C25;
+  --border-color: rgba(39, 39, 42, 0.8);
+  --text-primary: #F4F4F5;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --focus-ring: #2563EB;
+}
+
+html.light {
+  color-scheme: light;
+  --bg-canvas: #F8F9FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-hover: #F4F4F5;
+  --border-color: #E4E4E7;
+  --text-primary: #09090B;
+  --text-secondary: #52525B;
+  --text-muted: #71717A;
+  --focus-ring: #2563EB;
+}
